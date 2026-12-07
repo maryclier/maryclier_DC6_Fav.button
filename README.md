@@ -40,3 +40,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 - **When do `loading.tsx` and `error.tsx` show?** `loading.tsx` appears while a route is loading. `error.tsx` appears if that route hits an error it cannot handle.
 - **Why must `error.tsx` start with `"use client"`?** Next.js error boundaries run as Client Components so they can handle errors and let the user try again.
 # Mediano_DC6
+# maryclier_DC6_Fav.button
