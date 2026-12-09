@@ -1,43 +1,20 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Getting Started
+# Searchable Projects Page
 
-First, run the development server:
+**Student:** Mary Clier Mediano  
+**Course:** BSIT  
+**Activity:** Performance Task 2
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Guide Questions
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 1. Which of your files are Client Components, and why?
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+The `searchable-page.tsx` and `favorite-button.tsx` files are Client Components because they use React state and event handlers to handle user interactions.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 2. Why is your `/projects` page not a Client Component?
 
-## Learn More
+The `/projects` page is a Server Component because it retrieves the project data and displays the page. It does not need client-side state or event handlers.
 
-To learn more about Next.js, take a look at the following resources:
+### 3. How does the list get from the server page to the search box?
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-## Short Answers
-
-- **Why do we `await params` in Next.js 16?** `params` is a Promise now, so we await it before reading route values like `slug`.
-- **When do `loading.tsx` and `error.tsx` show?** `loading.tsx` appears while a route is loading. `error.tsx` appears if that route hits an error it cannot handle.
-- **Why must `error.tsx` start with `"use client"`?** Next.js error boundaries run as Client Components so they can handle errors and let the user try again.
-# Mediano_DC6
-# maryclier_DC6_Fav.button
+The server page imports the projects array from `lib/projects.ts` and passes it to the `SearchableProjects` component through props. The Client Component receives the list and filters it based on the user's search input.
